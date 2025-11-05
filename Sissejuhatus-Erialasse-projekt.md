@@ -1,1 +1,1 @@
-Tere tulemast Sissejuhatus eriala projekti wikisse!
+Tere tulemast Sissejuhatus erialasse projekti wikisse!
