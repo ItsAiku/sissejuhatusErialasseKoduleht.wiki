@@ -1,1 +1,1 @@
-Welcome to the sissejuhatusErialasseKoduleht wiki!
+Tere tulemast Sissejuhatus erialasse projekti wikisse!
